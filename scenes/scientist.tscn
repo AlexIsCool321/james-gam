@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://usfhudbhf5j6"]
+
+[ext_resource type="Texture2D" uid="uid://q2k6vkncg2ny" path="res://icon.svg" id="1_bcf38"]
+[ext_resource type="Script" uid="uid://c0df868xiql1u" path="res://scripts/scientist.gd" id="2_8y8wj"]
+
+[node name="Scientist" type="TextureButton" unique_id=295016810]
+offset_right = 40.0
+offset_bottom = 40.0
+texture_normal = ExtResource("1_bcf38")
+script = ExtResource("2_8y8wj")

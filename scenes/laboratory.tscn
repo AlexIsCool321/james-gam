@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://by1jcunspq1he"]
 
+[ext_resource type="Texture2D" uid="uid://dg6g7f65c2rsl" path="res://assets/art/lab.jpg" id="1_fknr6"]
+[ext_resource type="PackedScene" uid="uid://usfhudbhf5j6" path="res://scenes/scientist.tscn" id="2_stu8i"]
+
 [node name="Laboratory" type="Control" unique_id=1556596540]
 layout_mode = 3
 anchors_preset = 15
@@ -8,11 +11,28 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1285666441]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2132619434]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.9468557, 0.73664945, 0.20015386, 1)
+texture = ExtResource("1_fknr6")
+
+[node name="Scientist" parent="." unique_id=295016810 instance=ExtResource("2_stu8i")]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 450.0
+offset_right = 328.0
+offset_bottom = 578.0
+infoText = "Science Group does science"
+
+[node name="Scientist2" parent="." unique_id=1199804080 instance=ExtResource("2_stu8i")]
+layout_mode = 0
+offset_left = 546.0
+offset_top = 367.0
+offset_right = 674.0
+offset_bottom = 495.0
+sector = "Industry"
+infoText = "Industry group does nothing"

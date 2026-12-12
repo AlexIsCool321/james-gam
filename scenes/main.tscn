@@ -61,9 +61,14 @@ visible = false
 custom_minimum_size = Vector2(-10, 20)
 layout_mode = 2
 
-[node name="Info" type="PanelContainer" parent="MarginContainer/HBoxContainer/UI" unique_id=496734705]
+[node name="InfoPanel" type="PanelContainer" parent="MarginContainer/HBoxContainer/UI" unique_id=496734705]
 custom_minimum_size = Vector2(0, 250)
 layout_mode = 2
+
+[node name="InfoText" type="RichTextLabel" parent="MarginContainer/HBoxContainer/UI/InfoPanel" unique_id=1811222417]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
 
 [node name="Spacer" type="Control" parent="MarginContainer/HBoxContainer/UI" unique_id=1506970050]
 layout_mode = 2
@@ -96,6 +101,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 
 [node name="EndTurnBtn" type="Button" parent="MarginContainer/HBoxContainer/UI/HBoxContainer" unique_id=518697233]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(140, 0)
 layout_mode = 2
 text = "END TURN"
