@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://dctsd6514mmv2"]
 
+[ext_resource type="Texture2D" uid="uid://ckbxuhsbh31cw" path="res://assets/art/colorful-city.png" id="1_ombu1"]
+[ext_resource type="PackedScene" uid="uid://dfwi02oymuj1u" path="res://scenes/industry.tscn" id="2_sio5c"]
+
 [node name="WorldOverview" type="Control" unique_id=134463832]
 layout_mode = 3
 anchors_preset = 15
@@ -8,11 +11,27 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ColorRect" type="ColorRect" parent="." unique_id=770042663]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1312628374]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0.09019608, 1, 1)
+texture = ExtResource("1_ombu1")
+
+[node name="Industry" parent="." unique_id=1376492121 instance=ExtResource("2_sio5c")]
+layout_mode = 0
+offset_left = 136.0
+offset_top = 314.0
+offset_right = 342.0
+offset_bottom = 540.0
+
+[node name="Industry2" parent="." unique_id=1702318067 instance=ExtResource("2_sio5c")]
+layout_mode = 0
+offset_left = 353.0
+offset_top = 138.0
+offset_right = 559.0
+offset_bottom = 364.0
+sector = "Military"
+infoText = "This is some ammo factory"

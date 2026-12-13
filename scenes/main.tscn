@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dctsd6514mmv2" path="res://scenes/world_overview.tscn" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://by1jcunspq1he" path="res://scenes/laboratory.tscn" id="2_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://bndu1a8te8v6y" path="res://scenes/ai_development_tree.tscn" id="3_tbgi4"]
+[ext_resource type="Script" uid="uid://b55kqkca6mhcv" path="res://scripts/cardSlot.gd" id="5_tbgi4"]
 
 [node name="Main" type="Control" unique_id=1842346031]
 layout_mode = 3
@@ -70,7 +71,44 @@ unique_name_in_owner = true
 layout_mode = 2
 bbcode_enabled = true
 
+[node name="ActionRow" type="HBoxContainer" parent="MarginContainer/HBoxContainer/UI" unique_id=1389356405]
+layout_mode = 2
+theme_override_constants/separation = 45
+
+[node name="LblPoints" type="Label" parent="MarginContainer/HBoxContainer/UI/ActionRow" unique_id=1857956599]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ActionBtn" type="Button" parent="MarginContainer/HBoxContainer/UI/ActionRow" unique_id=692069780]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Inventory" type="HBoxContainer" parent="MarginContainer/HBoxContainer/UI" unique_id=1727804013]
+layout_mode = 2
+size_flags_vertical = 10
+
+[node name="Button" type="Button" parent="MarginContainer/HBoxContainer/UI/Inventory" unique_id=559458357]
+layout_mode = 2
+script = ExtResource("5_tbgi4")
+
+[node name="Button2" type="Button" parent="MarginContainer/HBoxContainer/UI/Inventory" unique_id=1141108270]
+layout_mode = 2
+script = ExtResource("5_tbgi4")
+
+[node name="Button3" type="Button" parent="MarginContainer/HBoxContainer/UI/Inventory" unique_id=1614768361]
+layout_mode = 2
+script = ExtResource("5_tbgi4")
+
+[node name="Button4" type="Button" parent="MarginContainer/HBoxContainer/UI/Inventory" unique_id=1599775776]
+layout_mode = 2
+script = ExtResource("5_tbgi4")
+
+[node name="Button5" type="Button" parent="MarginContainer/HBoxContainer/UI/Inventory" unique_id=1368126734]
+layout_mode = 2
+script = ExtResource("5_tbgi4")
+
 [node name="Spacer" type="Control" parent="MarginContainer/HBoxContainer/UI" unique_id=1506970050]
+visible = false
 layout_mode = 2
 size_flags_vertical = 3
 

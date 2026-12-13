@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dfwi02oymuj1u"]
+
+[ext_resource type="Script" uid="uid://djqv2nil3f2ny" path="res://scripts/industry.gd" id="1_5j0ew"]
+[ext_resource type="Texture2D" uid="uid://b0w173fc3fu3s" path="res://assets/art/industry.png" id="1_onbwx"]
+[ext_resource type="Texture2D" uid="uid://hweepejp6g7a" path="res://assets/art/human(relatively).jpg" id="3_v6ksf"]
+[ext_resource type="Texture2D" uid="uid://cxn5h6w08oymi" path="res://assets/art/AIMarker.jpg" id="4_a4y8t"]
+
+[node name="Industry" type="TextureButton" unique_id=1376492121]
+offset_right = 139.0
+offset_bottom = 167.0
+texture_normal = ExtResource("1_onbwx")
+script = ExtResource("1_5j0ew")
+infoText = "This is some science factory"
+
+[node name="PlayerMark" type="Sprite2D" parent="." unique_id=1112352698]
+position = Vector2(156.875, 176.37502)
+scale = Vector2(0.3003876, 0.20397283)
+texture = ExtResource("3_v6ksf")
+
+[node name="AIMark" type="Sprite2D" parent="." unique_id=1303017761]
+position = Vector2(154.00002, 175.25)
+scale = Vector2(0.04921874, 0.053602815)
+texture = ExtResource("4_a4y8t")
