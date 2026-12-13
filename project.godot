@@ -13,7 +13,10 @@ config_version=5
 config/name="james-gam"
 run/main_scene="uid://b5hu7xs6vyxof"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="uid://dlm0uby2tq4mx"
+config/icon="uid://dlm0uby2tq4mx"
+boot_splash/minimum_display_time=2000
 
 [autoload]
 
