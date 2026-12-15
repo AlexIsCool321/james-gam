@@ -23,6 +23,9 @@ func _ready() -> void:
 	GameState.notify.connect(show_info)
 	GameState.cardClicked.connect(_on_card_clicked)
 	
+	#for now
+	GameState.aiWon.connect(func(): show_info("AI reached the center"))
+	
 func _on_card_clicked(card: String) -> void:
 	current = null    #sakrij ActionBtn
 	updateButton()
@@ -40,6 +43,7 @@ func _on_end_turn() -> void:
 	print(GameState.research)
 	print(GameState.AIresearch)
 	GameState.aiTurn()
+	GameState.aiAdvance()
 	GameState.updateWorld()
 	GameState.pointsReset()
 	show_scene(1)

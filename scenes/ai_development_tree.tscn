@@ -1,20 +1,12 @@
 [gd_scene format=3 uid="uid://bndu1a8te8v6y"]
 
-[ext_resource type="Texture2D" uid="uid://bomr2h3oqqmia" path="res://assets/art/AIDevelopmentTree(placeholderofc).png" id="1_bbdoj"]
+[ext_resource type="Script" uid="uid://xw6c14ml4ars" path="res://scripts/ai_development_tree.gd" id="1_bbdoj"]
 
-[node name="AIDevelopmentTree" type="Control" unique_id=977776999]
+[node name="AIDevelopmentTree" type="Control" unique_id=1665404515]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-
-[node name="TextureRect" type="TextureRect" parent="." unique_id=613696247]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = ExtResource("1_bbdoj")
+script = ExtResource("1_bbdoj")
